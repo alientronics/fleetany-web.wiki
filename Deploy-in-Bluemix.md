@@ -1,6 +1,7 @@
 ## What you'll need:
 
 * a valid IBM Bluemix ID
+* https://console.ng.bluemix.net/registration/
 
 ## Deploying:
 
