@@ -28,20 +28,14 @@
  * Organization: {myuser} (default)
  * Space: dev (default)
  * App Name: {tpms-myuser} (default)
- * Deploy script: (default)
+ * Deploy script:
   ```
 #!/bin/bash
+cf create-service cleardb spark mysql-db
 cf push "${CF_APP}"
   ```
 * Run this deploy stage. 
- * It's going to fail, because there's no mysql-db service
-
-### Create a ClearDB service
-* https://console.ng.bluemix.net/catalog/cleardb-mysql-database/
- * Space: dev (default)
- * App: {tpms-myuser}
- * Service name: mysql-db
- * Plan: SparkDB (default)
+* Done!
 
 ### Dashboard
 
