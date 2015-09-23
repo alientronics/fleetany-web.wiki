@@ -3,7 +3,9 @@
 * a valid IBM Bluemix ID
 * https://console.ng.bluemix.net/registration/
 
-## Deploying:
+[![Deploy to Bluemix](https://bluemix.net/deploy/button.png)](https://bluemix.net/deploy?repository=https://github.com/alientronics/tpms-dashboard)
+
+## Deploying Manually:
 
 ### Create a new project
 * https://hub.jazz.net/create
